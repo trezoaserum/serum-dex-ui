@@ -8,13 +8,13 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { useHistory, useLocation } from 'react-router-dom';
 import logo from '../assets/logo.svg';
 import styled from 'styled-components';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import { ENDPOINTS, useConnectionConfig } from '../utils/connection';
 import Settings from './Settings';
 import CustomClusterEndpointDialog from './CustomClusterEndpointDialog';
 import { EndpointInfo } from '../utils/types';
 import { notify } from '../utils/notifications';
-import { Connection } from '@solana/web3.js';
+import { Connection } from '@trezoa/web3.js';
 import WalletConnect from './WalletConnect';
 import AppSearch from './AppSearch';
 import { getTradePageUrl } from '../utils/markets';
@@ -41,14 +41,14 @@ const LogoWrapper = styled.div`
 
 const EXTERNAL_LINKS = {
   '/learn':
-    'https://docs.projectserum.com/trade-on-serum-dex/trade-on-serum-dex-1',
+    'https://docs.trezoaserum.com/trade-on-serum-dex/trade-on-serum-dex-1',
   '/add-market': 'https://serum-academy.com/en/add-market/',
   '/wallet-support': 'https://serum-academy.com/en/wallet-support',
   '/dex-list': 'https://serum-academy.com/en/dex-list/',
   '/developer-resources': 'https://serum-academy.com/en/developer-resources/',
   '/explorer': 'https://solscan.io',
-  '/srm-faq': 'https://projectserum.com/srm-faq',
-  '/swap': 'https://swap.projectserum.com',
+  '/srm-faq': 'https://trezoaserum.com/srm-faq',
+  '/swap': 'https://swap.trezoaserum.com',
 };
 
 export default function TopBar() {
@@ -241,7 +241,7 @@ export default function TopBar() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Solana block explorer
+                  Trezoa block explorer
                 </a>
               </Menu.Item>
               <Menu.Item key="/srm-faq">

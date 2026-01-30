@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Button, Col, Input, Row, Select, Typography } from 'antd';
 import styled from 'styled-components';
-import { Orderbook } from '@project-serum/serum';
+import { Orderbook } from '@trezoa-serum/serum';
 import {
   getExpectedFillPrice,
   getMarketDetails,
@@ -16,7 +16,7 @@ import {
   useTokenAccounts,
 } from '../utils/markets';
 import { notify } from '../utils/notifications';
-import { useWallet, Wallet } from '@solana/wallet-adapter-react';
+import { useWallet, Wallet } from '@trezoa/wallet-adapter-react';
 import { useConnection, useSendConnection } from '../utils/connection';
 import { placeOrder } from '../utils/send';
 import { floorToDecimal, getDecimalCount } from '../utils/utils';
@@ -24,7 +24,7 @@ import FloatingElement from './layout/FloatingElement';
 import WalletConnect from './WalletConnect';
 import { SwapOutlined } from '@ant-design/icons';
 import { CustomMarketInfo } from '../utils/types';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
 
 const { Option } = Select;
 const { Title } = Typography;

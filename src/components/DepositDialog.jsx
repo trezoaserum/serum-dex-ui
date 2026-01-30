@@ -5,7 +5,7 @@ import {
   useMarket,
   useSelectedQuoteCurrencyAccount,
 } from '../utils/markets';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import Link from './Link';
 
 export default function DepositDialog({ onClose, baseOrQuote }) {
@@ -42,7 +42,7 @@ export default function DepositDialog({ onClose, baseOrQuote }) {
         <p style={{ color: 'white' }}>Mint address:</p>
         <p style={{ color: 'rgba(255,255,255,0.5)' }}>{coinMint.toBase58()}</p>
         <div>
-          <p style={{ color: 'white' }}>SPL Deposit address:</p>
+          <p style={{ color: 'white' }}>TPL Deposit address:</p>
           <p style={{ color: 'rgba(255,255,255,0.5)' }}>
             {account ? (
               account.pubkey.toBase58()

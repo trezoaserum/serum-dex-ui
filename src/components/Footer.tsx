@@ -14,8 +14,8 @@ const footerElements = [
   { description: 'Discord', link: helpUrls.discord },
   { description: 'Telegram', link: helpUrls.telegram },
   { description: 'GitHub', link: helpUrls.github },
-  { description: 'Project Serum', link: helpUrls.projectSerum },
-  { description: 'Solana Network', link: helpUrls.solanaBeach },
+  { description: 'Trezoa Serum', link: helpUrls.projectSerum },
+  { description: 'Trezoa Network', link: helpUrls.solanaBeach },
 ];
 
 export const CustomFooter = () => {

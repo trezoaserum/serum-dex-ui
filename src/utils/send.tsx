@@ -12,12 +12,12 @@ import {
   SystemProgram,
   Transaction,
   TransactionSignature,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import {
   Token,
   ASSOCIATED_TOKEN_PROGRAM_ID,
   TOKEN_PROGRAM_ID,
-} from '@solana/spl-token';
+} from '@trezoa/tpl-token';
 import BN from 'bn.js';
 import {
   DexInstructions,
@@ -26,16 +26,16 @@ import {
   parseInstructionErrorResponse,
   TOKEN_MINTS,
   TokenInstructions,
-} from '@project-serum/serum';
+} from '@trezoa-serum/serum';
 import { SelectedTokenAccounts, TokenAccount } from './types';
-import { Order } from '@project-serum/serum/lib/market';
+import { Order } from '@trezoa-serum/serum/lib/market';
 import { Buffer } from 'buffer';
 import assert from 'assert';
 import { struct } from 'superstruct';
 import {
   BaseSignerWalletAdapter,
   WalletAdapter,
-} from '@solana/wallet-adapter-base';
+} from '@trezoa/wallet-adapter-base';
 
 export async function createTokenAccountTransaction({
   connection,
@@ -436,7 +436,7 @@ export async function placeOrder({
   const payer = side === 'sell' ? baseCurrencyAccount : quoteCurrencyAccount;
   if (!payer) {
     notify({
-      message: 'Need an SPL token account for cost currency',
+      message: 'Need an TPL token account for cost currency',
       type: 'error',
     });
     return;

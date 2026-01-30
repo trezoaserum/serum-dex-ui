@@ -12,14 +12,14 @@ import {
   useSelectedQuoteCurrencyAccount,
   useSelectedQuoteCurrencyBalances,
 } from '../utils/markets';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import { notify } from '../utils/notifications';
 import {
   floorToDecimal,
   getDecimalCount,
   roundToDecimal,
 } from '../utils/utils';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
 import { useSendConnection } from '../utils/connection';
 import FloatingElement from './layout/FloatingElement';
 import { getUnixTs, placeOrder } from '../utils/send';

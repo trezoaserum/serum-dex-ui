@@ -1,13 +1,13 @@
 import React, { useContext, useEffect, useState } from 'react';
 import { useConnection } from './connection';
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import {
   NameRegistryState,
   getHashedName,
   getNameAccountKey,
   getTwitterRegistry,
-} from '@solana/spl-name-service';
-import { TOKEN_PROGRAM_ID } from '@solana/spl-token';
+} from '@trezoa/tpl-name-service';
+import { TOKEN_PROGRAM_ID } from '@trezoa/tpl-token';
 import { useLocalStorageState } from './utils';
 
 interface ReferrerContextValues {
@@ -45,7 +45,7 @@ export async function findAssociatedTokenAddress(
   )[0];
 }
 
-// Address of the SOL TLD
+// Address of the TRZ TLD
 export const SOL_TLD_AUTHORITY = new PublicKey(
   '58PwtjSDuFHuUkYjH9BYnnQKHfwo9reZhC2zMJv9JPkx',
 );
@@ -84,9 +84,9 @@ export const useFeesAccountsFromRefCode = (refCode: string | undefined) => {
       }
       try {
         let nameRegistryState: NameRegistryState;
-        if (refCode.includes('.sol')) {
+        if (refCode.includes('.trz')) {
           const { inputDomainKey } = await getInputKey(
-            refCode.replace('.sol', ''),
+            refCode.replace('.trz', ''),
           );
           nameRegistryState = await NameRegistryState.retrieve(
             connection,

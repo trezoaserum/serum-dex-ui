@@ -2,8 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { Col, Input, Modal, Row, Typography } from 'antd';
 import { notify } from '../utils/notifications';
 import { isValidPublicKey } from '../utils/utils';
-import { PublicKey } from '@solana/web3.js';
-import { Market, MARKETS, TOKEN_MINTS } from '@project-serum/serum';
+import { PublicKey } from '@trezoa/web3.js';
+import { Market, MARKETS, TOKEN_MINTS } from '@trezoa-serum/serum';
 import { useAccountInfo, useConnection } from '../utils/connection';
 import { LoadingOutlined } from '@ant-design/icons';
 

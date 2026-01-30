@@ -2,7 +2,7 @@ import { Button, Dropdown, Menu, Modal } from 'antd';
 import React, { useState } from 'react';
 
 import LinkAddress from './LinkAddress';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 
 export default function WalletConnect() {
   const {

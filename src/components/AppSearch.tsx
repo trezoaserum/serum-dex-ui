@@ -1,24 +1,24 @@
 import React, { useRef, useState } from 'react';
 import { Select, Typography } from 'antd';
 import { SearchOutlined } from '@ant-design/icons';
-import { TOKEN_MINTS } from '@project-serum/serum';
-import apps from '@project-serum/awesome-serum';
+import { TOKEN_MINTS } from '@trezoa-serum/serum';
+import apps from '@trezoa-serum/awesome-serum';
 
 const { Option } = Select;
 
 const appsAndTokens = apps.concat(
   TOKEN_MINTS.map((mint) => {
     return {
-      name: `${mint.name} SPL`,
+      name: `${mint.name} TPL`,
       url: `https://solscan.io/address/${mint.address.toBase58()}`,
-      description: `${mint.name} SPL token`,
+      description: `${mint.name} TPL token`,
       icon: '',
       tags: [
         'token',
         'blockchain',
-        'solana',
-        'spl',
-        'solana',
+        'trezoa',
+        'tpl',
+        'trezoa',
         mint.address.toBase58(),
       ],
     };

@@ -4,7 +4,7 @@ import { Button, Row } from 'antd';
 import { settleAllFunds } from '../../utils/send';
 import { notify } from '../../utils/notifications';
 import { useConnection } from '../../utils/connection';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import {
   useAllMarkets,
   useSelectedTokenAccounts,
@@ -12,8 +12,8 @@ import {
 } from '../../utils/markets';
 import StandaloneTokenAccountsSelect from '../StandaloneTokenAccountSelect';
 import { abbreviateAddress } from '../../utils/utils';
-import { PublicKey } from '@solana/web3.js';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
+import { PublicKey } from '@trezoa/web3.js';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
 
 export default function WalletBalancesTable({
   walletBalances,

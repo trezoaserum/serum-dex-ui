@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { Button, Form, Input, Tooltip, Typography } from 'antd';
 import { notify } from '../utils/notifications';
-import { MARKETS } from '@project-serum/serum';
+import { MARKETS } from '@trezoa-serum/serum';
 import { useConnection } from '../utils/connection';
 import FloatingElement from '../components/layout/FloatingElement';
 import styled from 'styled-components';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import { listMarket } from '../utils/send';
 import { useMintInput } from '../components/useMintInput';
 
@@ -27,7 +27,7 @@ export default function ListNewMarketPage() {
     <Text>
       Base Token Mint Address{' '}
       <Text type="secondary">
-        (e.g. BTC solana address:{' '}
+        (e.g. BTC trezoa address:{' '}
         {
           <Text type="secondary" code>
             9n4nbM75f5Ui33ZbPYXn59EwSgE8CGsHtAeTH5YFeJ9E
@@ -43,7 +43,7 @@ export default function ListNewMarketPage() {
     <Text>
       Quote Token Mint Address{' '}
       <Text type="secondary">
-        (e.g. USDT solana address:{' '}
+        (e.g. USDT trezoa address:{' '}
         {
           <Text type="secondary" code>
             BQcdHdAQW1hczDbBi9hiegXAR7A98Q9jx3X3iBBBDiq4

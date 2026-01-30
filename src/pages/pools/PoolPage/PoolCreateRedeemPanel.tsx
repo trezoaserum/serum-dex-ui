@@ -1,19 +1,19 @@
-import { getPoolBasket, PoolInfo, PoolTransactions } from '@project-serum/pool';
+import { getPoolBasket, PoolInfo, PoolTransactions } from '@trezoa-serum/pool';
 import React, { useMemo, useState } from 'react';
 import FloatingElement from '../../../components/layout/FloatingElement';
 import { Button, Input, Spin, Tabs, Typography } from 'antd';
 import { MintInfo } from '../../../utils/tokens';
 import { useAsyncData } from '../../../utils/fetch-loop';
 import { useConnection } from '../../../utils/connection';
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import tuple from 'immutable-tuple';
 import PoolBasketDisplay from './PoolBasketDisplay';
 import BN from 'bn.js';
 import { notify } from '../../../utils/notifications';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import { useTokenAccounts } from '../../../utils/markets';
 import { sendTransaction } from '../../../utils/send';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
 import assert from 'assert';
 
 const { Text } = Typography;

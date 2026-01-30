@@ -11,7 +11,7 @@ import {
   useTokenAccounts,
 } from '../utils/markets';
 import DepositDialog from './DepositDialog';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import Link from './Link';
 import { settleFunds } from '../utils/send';
 import { useSendConnection } from '../utils/connection';
@@ -24,7 +24,7 @@ import { useInterval } from '../utils/useInterval';
 import { useLocalStorageState } from '../utils/utils';
 import { AUTO_SETTLE_DISABLED_OVERRIDE } from '../utils/preferences';
 import { useReferrer } from '../utils/referrer';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
 
 const RowBox = styled(Row)`
   padding-bottom: 20px;

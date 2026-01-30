@@ -1,9 +1,9 @@
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import React, { ReactElement, useMemo, useState } from 'react';
 import { useAccountInfo } from '../utils/connection';
 import { isValidPublicKey } from '../utils/utils';
 import { ValidateStatus } from 'antd/lib/form/FormItem';
-import { TokenInstructions } from '@project-serum/serum';
+import { TokenInstructions } from '@trezoa-serum/serum';
 import { parseTokenMintData, useMintToTickers } from '../utils/tokens';
 import { AutoComplete, Form, Tooltip } from 'antd';
 import Link from './Link';
@@ -62,17 +62,17 @@ export function useMintInput(
             };
           } else {
             validateStatus = 'error';
-            help = 'Invalid SPL mint';
+            help = 'Invalid TPL mint';
           }
         } else {
           validateStatus = 'error';
-          help = 'Invalid SPL mint address';
+          help = 'Invalid TPL mint address';
         }
       } else if (isValidPublicKey(address) && !loaded) {
         validateStatus = 'validating';
       } else {
         validateStatus = 'error';
-        help = 'Invalid Solana address';
+        help = 'Invalid Trezoa address';
       }
     }
     return { validateStatus, hasFeedback, help, mintInfo };

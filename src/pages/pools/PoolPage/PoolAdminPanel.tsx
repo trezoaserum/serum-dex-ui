@@ -1,9 +1,9 @@
 import React, { FormEvent, useMemo, useState } from 'react';
-import { AdminControlledPoolInstructions, PoolInfo } from '@project-serum/pool';
-import { TokenInstructions } from '@project-serum/serum';
+import { AdminControlledPoolInstructions, PoolInfo } from '@trezoa-serum/pool';
+import { TokenInstructions } from '@trezoa-serum/serum';
 import FloatingElement from '../../../components/layout/FloatingElement';
 import { useConnection } from '../../../utils/connection';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import {
   getSelectedTokenAccountForMint,
   useTokenAccounts,
@@ -15,14 +15,14 @@ import {
   PublicKey,
   SystemProgram,
   Transaction,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { AutoComplete, Button, Input, Select, Tabs } from 'antd';
 import {
   createAssociatedTokenAccount,
   getAssociatedTokenAddress,
-} from '@project-serum/associated-token';
+} from '@trezoa-serum/associated-token';
 import { parseTokenMintData, useMintToTickers } from '../../../utils/tokens';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
 import BN from 'bn.js';
 import { refreshAllCaches } from '../../../utils/fetch-loop';
 

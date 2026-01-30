@@ -8,15 +8,15 @@ import {
   Tooltip,
   Typography,
 } from 'antd';
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import { useConnection } from '../../utils/connection';
 import FloatingElement from '../../components/layout/FloatingElement';
 import styled from 'styled-components';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import { sendSignedTransaction, signTransactions } from '../../utils/send';
 import { useMintInput } from '../../components/useMintInput';
-import { PoolTransactions } from '@project-serum/pool';
+import { PoolTransactions } from '@trezoa-serum/pool';
 import { useTokenAccounts } from '../../utils/markets';
 import BN from 'bn.js';
 import { notify } from '../../utils/notifications';

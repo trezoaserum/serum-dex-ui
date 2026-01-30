@@ -2,12 +2,12 @@ import React, { useContext, useState } from 'react';
 import { sleep, useLocalStorageState } from './utils';
 import { useInterval } from './useInterval';
 import { useConnection } from './connection';
-import { useWallet } from '@solana/wallet-adapter-react';
+import { useWallet } from '@trezoa/wallet-adapter-react';
 import { useMarketInfos, useTokenAccounts } from './markets';
 import { settleAllFunds } from './send';
 import { PreferencesContextValues } from './types';
-import { Market } from '@project-serum/serum';
-import { BaseSignerWalletAdapter } from '@solana/wallet-adapter-base';
+import { Market } from '@trezoa-serum/serum';
+import { BaseSignerWalletAdapter } from '@trezoa/wallet-adapter-base';
 
 export const AUTO_SETTLE_DISABLED_OVERRIDE = true;
 
